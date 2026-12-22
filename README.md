@@ -17,7 +17,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-228B45?style=for-the-badge&logo=vite&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -28,12 +28,12 @@
 
 # 📊 GitHub Stats
 
-![GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kuro3107&theme=midnight_purple)
-![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kuro3107&theme=midnight_purple)
+![GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kuro3107&theme=merko)
+![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kuro3107&theme=merko)
 
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=Kuro3107&theme=midnight-purple)
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=Kuro3107&theme=merko)
 
-![Contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=midnight_purple)
+![Contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko)
 
 ## 🏆 Featured Projects
 
