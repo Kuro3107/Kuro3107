@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214">
+<title>Phạm Hữu Quốc Tuấn · Front-end engineer</title>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#245543"/></pattern>
+<g id="fan" fill="none" stroke="#59efa6" stroke-width="2"><circle r="27"/><circle r="6"/><path id="blade" d="M0-6 Q-14-19 0-23 Q12-24 5-4" fill="#196249"/><use href="#blade" transform="rotate(90)"/><use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(270)"/></g>
+</defs>
+<rect width="960" height="214" rx="16" fill="#091a17"/>
+<rect x="592" y="10" width="352" height="194" fill="url(#dots)"/>
+<g font-family="monospace" fill="#69efab"><text x="44" y="52" font-size="18" letter-spacing="3">@KURO3107</text>
+<text x="42" y="119" font-family="Arial, sans-serif" font-weight="bold" font-size="47" fill="#f2fff8">Phạm Hữu Quốc Tuấn</text>
+<text x="44" y="168" font-size="22">Front-end engineer</text></g>
+<g stroke="#59efa6" stroke-width="2" fill="#0c2922" stroke-linejoin="round">
+<path d="M692 49L777 19 887 43 805 74Z" fill="#184637"/>
+<path d="M692 49L805 74V194L692 167Z"/>
+<path d="M805 74L887 43V163L805 194Z" fill="#102e26"/>
+<g transform="matrix(1 0.23 0 1 702 63)"><rect width="92" height="94" rx="3"/><rect x="10" y="10" width="33" height="33"/><path d="M55 9V47M64 9V47M73 9V47M8 55H84V70H8Z M7 81H85"/></g>
+<g transform="matrix(1 -.37 0 .95 846 95)"><use href="#fan"/><use href="#fan" y="61"/></g>
+</g></svg>

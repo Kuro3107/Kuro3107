@@ -1,46 +1,22 @@
-# 💫 About Me
+![Phạm Hữu Quốc Tuấn — Front-end engineer, @Kuro3107](./banner.svg)
 
-👋 Hi, I’m **Phạm Hữu Quốc Tuấn** (@Kuro3107), a front-end software engineer from Vietnam.
+I’m Tuấn. I studied Software Engineering at FPT University in Vietnam. My work on a React app for PC builders started with a hardware question.
 
-🎓 I studied Software Engineering at FPT University.  
-🔭 I build React interfaces for everything from PC compatibility checks to blood donor matching.  
-🌱 I’m learning Flutter to bring my web development experience to mobile apps.  
-💬 Ask me about real-time chat, rendering Markdown in React, or picking parts for a PC.
+## Will these parts work together?
 
-## 🌐 Connect with me
+In [**Ez Build**](https://github.com/Kuro3107/EzBuild-FE), I worked on the interface for checking whether a set of PC parts fits together and can run the software you need. I also built the chat view that displays the AI assistant’s replies in real time, including Markdown formatting.
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tuanphq.dev@gmail.com)
-[![Projects](https://img.shields.io/badge/Projects-24292F?logo=github&logoColor=white)](https://github.com/Kuro3107?tab=repositories)
+## Two other interfaces I’ve built
 
-# 💻 Tech Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-228B45?style=for-the-badge&logo=vite&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-# 📊 GitHub Stats
-
-![GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kuro3107&theme=merko)
-![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kuro3107&theme=merko)
-
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=Kuro3107&theme=merko)
-
-![Contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko)
-
-## 🏆 Featured Projects
-
-| Project | What I built |
+| For someone who needs to… | My work |
 | --- | --- |
-| [Ez Build](https://github.com/Kuro3107/EzBuild-FE) | A PC builder interface with compatibility checks and an AI chat assistant. |
-| [LOOKOI](https://github.com/Kuro3107/LOOKOI) | A booking interface for visits to Japanese koi farms and fish delivery. |
+| Find a matching blood donor | I built a search interface for medical staff to look up registered donors by blood type, then wrote test cases for the application. |
+| Plan a trip to a koi farm in Japan | I built the [**LOOKOI**](https://github.com/Kuro3107/LOOKOI) booking flow for farm visits and fish delivery, worked with the backend team and deployed the site on Vercel. |
 
-### ✍️ Random Dev Quote
+## From browser to mobile
 
+I use **React**, **JavaScript** and **Vite** for web interfaces. My project work also includes analyzing **MySQL** data and testing software. I’m now learning **Flutter** to build mobile apps.
+
+![GitHub contribution activity for Kuro3107](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko)
+
+[Email me](mailto:tuanphq.dev@gmail.com) · [Browse my repositories](https://github.com/Kuro3107?tab=repositories)
