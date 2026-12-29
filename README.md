@@ -18,8 +18,8 @@ In [**Ez Build**](https://github.com/Kuro3107/EzBuild-FE), I worked on the inter
 I use **React**, **JavaScript** and **Vite** for web interfaces. My project work also includes analyzing **MySQL** data and testing software. I’m now learning **Flutter** to build mobile apps.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./garden/night.gif?v=bridge3">
-  <img width="100%" alt="Kuro’s pixel garden grows with GitHub contributions" src="./garden/day.gif?v=bridge3">
+  <source media="(prefers-color-scheme: dark)" srcset="./garden/night.gif?v=cat4">
+  <img width="100%" alt="Kuro’s pixel garden grows with GitHub contributions" src="./garden/day.gif?v=cat4">
 </picture>
 
 <img width="100%" alt="GitHub contribution activity for Kuro3107" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko">

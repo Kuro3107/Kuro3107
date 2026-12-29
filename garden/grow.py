@@ -41,6 +41,6 @@ if __name__=='__main__':
     state = progress(*collect(),previous=json.loads(path.read_text())['xp'] if path.exists() else 0)
     print(state)
     for night in [False,True]:
-        frames = [draw(state,night,i,today) for i in range(12)]
-        frames[0].save(root/('night.gif' if night else 'day.gif'),save_all=True,append_images=frames[1:],duration=180,loop=0)
+        frames = [draw(state,night,i,today) for i in range(48)]
+        frames[0].save(root/('night.gif' if night else 'day.gif'),save_all=True,append_images=frames[1:],duration=90,loop=0)
     path.write_text(json.dumps(state,indent=2)+'\n')

@@ -3,6 +3,8 @@ from random import Random
 from math import sin,pi
 
 def draw(s,night,t,date):
+    frame=t
+    t=(frame//2)%12
     rng=Random(3107)
     rand=rng.randint
     lv=s['level']
@@ -163,7 +165,33 @@ def draw(s,night,t,date):
         box(203,87+int(sin(t*pi/6)*2),3,2,'#f75844')
     else: box(162,82,6,5,white)
     if lv>=15:
-        sprite(132,88,'o...o/oowoo/ooooo..ooooo..o/o#o#o.oooooo..o/owwwoooooooo.oo/.wwwoooooooo oo/..ww..oo..oo'.replace(' ',''))
+        # One round trip per loop, with a short pause at each end.
+        phase=frame%24
+        facing=1 if frame<24 else -1
+        running=phase<20
+        x=103+facing*(min(phase,20)*5-50)
+        step=phase%6 if running else 1
+        y=104-[1,0,1,2,2,1][step]
+        oval(x,106,10,1,shade)
+        def mark(u,v,w,h,color):
+            box(x+(u if facing>0 else 1-u-w),y+v,w,h,color)
+        orange='#ff9139'
+        for i in range(8):
+            h=round(i*(0.7+0.38*sin(frame*pi/6)))
+            mark(-6-i,-4-h,3,3,orange if i<6 else white)
+        for side in [-1,1]:
+            stride=[-2,-1,1,3,2,0][step] if running else 0
+            for j in range(3):
+                mark(side*(4+round(stride*j/2)),-2+j,3,1,orange if j<2 else white)
+        oval(x,y-4,7,3,orange)
+        mark(-3,-3,8,2,white)
+        for u in [-4,-1,2]:
+            mark(u,-7,1,2,'#ad4924')
+        head=['o.....o','oo...oo','ooooooo','ooooooo','oo#ooo#','oowwwww','.wwwwww']
+        for j,row in enumerate(head):
+            for k,ch in enumerate(row):
+                if ch!='.':
+                    mark(3+k,j-10,1,1,{'o':orange,'#':ink,'w':white}[ch])
     for i in range(19):
         x=rand(0,359)
         y=rand(44,104)+int(sin((i+t)*pi/6)*3)
