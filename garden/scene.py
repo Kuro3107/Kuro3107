@@ -59,7 +59,7 @@ def draw(s,night,t,date):
         for i in range(44):
             x,y=rand(186,349),rand(78,102)
             box(x+int(2*sin((i+t)*pi/6)),y,rand(2,9),1,c('cbfff6','7dc1c6'))
-        for x,y in [(221,96),(287,84),(266,101)]:
+        for x,y in [(221,96),(287,84),(240,101)]:
             oval(x,y,5,1,shade)
             box(x-1,y-2,3,2,'#ff9ba9')
     if lv>=10:
@@ -67,7 +67,7 @@ def draw(s,night,t,date):
     if lv>=25:
         # Cross the entire pond from the far grass to the near bank.
         def span(y):
-            return 249-(y-66)//5, 7+(y-66)//8
+            return 265, 9+(y-66)//8
         for y in range(66,113):
             x,w=span(y)
             box(x-w,y,2*w+1,1,ink)
