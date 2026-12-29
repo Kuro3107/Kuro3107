@@ -19,9 +19,9 @@ I use **React**, **JavaScript** and **Vite** for web interfaces. My project work
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./garden/night.gif">
-  <img width="100%" alt="Kuro’s pixel garden grows with GitHub contributions" src="./garden/day.gif">
+  <img width="700" alt="Kuro’s pixel garden grows with GitHub contributions" src="./garden/day.gif">
 </picture>
 
-![GitHub contribution activity for Kuro3107](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko)
+<img width="700" alt="GitHub contribution activity for Kuro3107" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuro3107&theme=merko">
 
 [Email me](mailto:tuanphq.dev@gmail.com) · [Browse my repositories](https://github.com/Kuro3107?tab=repositories)

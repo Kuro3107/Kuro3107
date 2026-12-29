@@ -65,17 +65,26 @@ def draw(s,night,t,date):
     if lv>=10:
         poly([(87,76),(99,76),(160,116),(104,116)],c('ecc278','79646b'))
     if lv>=25:
-        for x in range(231,269,4):
-            y=94+(x-250)**2//22
-            box(x,y,4,4,ink)
-            box(x,y,3,2,'#ce834b')
-        for x in range(231,269):
-            box(x,88+(x-250)**2//22,1,2,ink)
-        for side in [230,268]:
-            for y in range(93,113):
-                box(side,y,2,1,'#804747')
-            for y in [93,103,111]:
-                box(side-1,y,4,2,white)
+        # Cross the entire pond from the far grass to the near bank.
+        def span(y):
+            return 249-(y-66)//5, 7+(y-66)//8
+        for y in range(66,113):
+            x,w=span(y)
+            box(x-w,y,2*w+1,1,ink)
+            if (y-66)%4:
+                box(x-w+1,y,2*w-1,1,c('bd6839','914447'))
+                if (y-66)%4==1:
+                    box(x-w+1,y,2*w-1,1,c('ffcc76','ed9756'))
+        for side in [-1,1]:
+            for y in range(66,113):
+                x,w=span(y)
+                u=x+side*w
+                box(u-1,y-6,3,1,ink)
+                box(u,y-6,1,1,'#da8547')
+                if (y-66)%11==0:
+                    box(u-2,y-9,5,11,ink)
+                    box(u-1,y-8,3,9,'#995039')
+                    box(u-2,y-9,5,2,white)
     def tree(x,y,r):
         oval(x,y,r,3,shade)
         box(x-3,y-r,7,r,ink)
