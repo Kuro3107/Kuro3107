@@ -2,6 +2,15 @@
 
 I’m Tuấn. I studied Software Engineering at FPT University in Vietnam. My work on a React app for PC builders started with a hardware question.
 
+## Try my projects
+
+Both demos run without sign-in. Reload to reset the sample data.
+
+| Project | Try it |
+| --- | --- |
+| [**FocusIsland**](https://focus-island-inky.vercel.app/?demo=1) | Finish a 15-second focus session, earn an egg and hatch a new island resident. |
+| [**Mammon**](https://mammon-m.vercel.app/?demo=1) | Create a savings jar, record an expense and explore monthly reports. |
+
 ## Will these parts work together?
 
 In [**Ez Build**](https://github.com/Kuro3107/EzBuild-FE), I worked on the interface for checking whether a set of PC parts fits together and can run the software you need. I also built the chat view that displays the AI assistant’s replies in real time, including Markdown formatting.
